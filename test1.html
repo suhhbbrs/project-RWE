@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Portfolio</title>
+  <link href="./icons8-star-filled-48.png" type="image/x-icon" rel="icon"/>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      flex-wrap: wrap;
+      min-height: 100vh;
+    }
+
+    aside {
+      flex: 1 1 250px;
+      max-width: 250px;
+      background-color: #f7f7f7;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    aside img {
+      border-radius: 50%;
+      width: 100px;
+      margin-bottom: 1rem;
+    }
+
+    aside nav {
+      margin-top: 1rem;
+    }
+
+    aside nav a {
+      display: block;
+      margin: 0.5rem 0;
+      color: #333;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .socials {
+      margin-top: 1rem;
+    }
+
+    .socials i {
+      margin: 0.5rem;
+      font-size: 18px;
+    }
+
+    main {
+      flex: 3 1 500px;
+      padding: 2rem;
+      background-color: lab(95.62% -1.73 5.89);
+    }
+
+    .portfolio-header {
+      margin-bottom: 2rem;
+    }
+
+    .filters {
+      margin-bottom: 1rem;
+    }
+
+    .filters button {
+      margin-right: 0.5rem;
+      padding: 0.5rem 1rem;
+      border: black;
+      background: #eee;
+      color: black;
+    }
+    .filters .active {
+        background: #000;
+        color: #fff;
+      }
+
+
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .card {
+      flex: 1 1 250px;
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      overflow: hidden;
+    }
+
+    .card img {
+      width: 100%;
+      display: block;
+    }
+
+    .card-content {
+      padding: 0.5rem;
+    }
+
+    .card-content h3 {
+      margin-bottom: 0.5rem;
+    }
+
+    .card-content p {
+      font-size: 1rem;
+      color: #555;
+    }
+  </style>
+ 
+  <link rel="stylesheet" href="mo.jpg">
+</head>
+<body>
+
+  <aside>
+    <img src="mo11.jpg" />
+    <h2>Mohamed Hammam</h2>
+    <p>Template by You</p>
+    <nav>
+      <a>Mohamed Hammam</a>
+      <a>ABOUT</a>
+      <a>CONTACT</a>
+    </nav>
+    <div class="socials">
+      <i class="fab fa-facebook"></i>
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-pinterest"></i>
+      <i class="fab fa-twitter"></i>
+      <i class="fab fa-linkedin"></i>
+    </div>
+  </aside>
+
+  <main>
+    <div class="portfolio-header">
+      <h1>Nature Photos</h1>
+    </div>
+
+    <div class="filters">
+      <button class="active">All</button>
+      <button>Design</button>
+      <button>Photos</button>
+      <button>Art</button>
+    </div>
+
+    <div class="gallery">
+      <div class="card">
+        <img src="https://imgv3.fotor.com/images/blog-richtext-image/a-lake-with-montains-and-trees.jpg" alt="">
+        <div class="card-content">
+          <h3>Lorem Ipsum</h3>
+          <p>Short description about this item, just like in the original layout.</p>
+        </div>
+      </div>
+      
+      <div class="card">
+        <img src="mohamed.jpg" alt="">
+        <div class="card-content">
+          <h3>Lorem Ipsum</h3>
+          <p>Another gallery item with some description text.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="mo.jpg" width="200px">
+        <div class="card-content">
+          <h3>Lorem Ipsum</h3>
+          <p>Gallery items are responsive thanks to Flexbox.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="mo3.jpg" width="200px">
+        <div class="card-content">
+          <h3>Lorem Ipsum</h3>
+          <p>Gallery items are responsive thanks to Flexbox.</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+</body>
+</html>
